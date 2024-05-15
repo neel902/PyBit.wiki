@@ -1,0 +1,39 @@
+THIS WIKI IS UNDER PROGRESS. FOR NOW, THE ONLY WAY TO GET THE FULL DETAILS IS TO LOOK AT THE SOURCE CODE
+
+## Commands
+
+### FUNCTIONS
+.func_name
+
+**code**
+
+### DATA SECTION
+_data
+
+**REG** {name} {address} *- Intitialise a register for use, with a name*
+
+**DISP** *- Intitialise the GPU*
+
+**LET** {name} {value} *- Create a variable*
+
+**LTR** {name} {lowercase letter} *- Access the binary code of a lowercase letter or other supported character*
+### OTHER SECTIONS
+_start, _tick
+
+**ADD** {r1} {r2} {out}
+
+**RUN** *- Runs $rdi*
+
+**SUB** {r1} {r2} {out}
+
+**OUT/BOUT/PRN/PRL** {reg(char_code)(str)}
+
+**NOT, AND, OR, XOR, NOR, NAND, XNOR** {out} {reg1} (reg2[optional])
+
+**SET/BSET/SSET** {reg} {value|bit|string}
+
+**MOV** {reg} {out}
+
+**INP** {reg}
+
+**SYSCALL** *- Uses registries $rax, $rdi*
