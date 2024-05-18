@@ -14,7 +14,7 @@ _data
 
 **DISP** *- Intitialise the GPU*
 
-**LET** {name} {value} *- Create a variable*
+**LET** {name} {value} *- Create a variable* **[Deprecated]**
 
 **LTR** {name} {lowercase letter} *- Access the binary code of a lowercase letter or other supported character*
 ### OTHER SECTIONS
