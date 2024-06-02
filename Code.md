@@ -42,8 +42,10 @@ _start, _tick
 ```
 $rdi     | function
 ---------+-------------------------
-00000001 | Open file $rax
-00000010 | Read file into $rax
-00000011 | Write $rax to file
+00000001 | Open file $rdi
+00000010 | Read file into $rdi
+00000011 | Write $rdi to file
 00000100 | Close file
+00000101 | Request URL
+00000110 | Read the webpage HTML and save it to $rdi
 ```
