@@ -36,4 +36,14 @@ _start, _tick
 
 **INP** {reg}
 
-**SYSCALL** *- Uses registries $rax, $rdi*
+**SYSCALL** *- System Call. Uses registries $rax, $rdi*
+
+### SYSCALL IDS
+```
+$rdi     | function
+---------+-------------------------
+00000001 | Open file $rax
+00000010 | Read file into $rax
+00000011 | Write $rax to file
+00000100 | Close file
+```
